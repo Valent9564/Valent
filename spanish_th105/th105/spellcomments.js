@@ -429,7 +429,7 @@
             "Como no puedes verla mientras se mueve, en esencia",
             "funciona como una especie de teletransporte. Deja",
             "cartas detrás en su posición original, aparentemente",
-            "porque lo considera un truco de"
+            "porque lo considera un truco de",
             "magia."
         ],
         "owner": "Sakuya Izayoi"
